@@ -1,7 +1,4 @@
 FROM fedora:latest
-RUN dnf update
-RUN dnf install pip \
-    && dnf install httpd
 USER root
 RUN mkdir -ms 777 /structure
 USER nobody
