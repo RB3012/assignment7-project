@@ -4,7 +4,7 @@ RUN dnf install -y pip \
     && dnf install -y httpd
 USER root
 RUN mkdir -m 777 /structure
-RUN useradd collin
+RUN useradd -ms /bin/bash collin
 COPY index.html /var/www/html/index.html
 RUN echo "Containers are easy!" > /var/www/html/index.html
 USER sync
